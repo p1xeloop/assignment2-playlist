@@ -41,12 +41,11 @@ I got the error "variable mine is already defined" because I declared it two tim
 
 ## 4. AI use
 
-Tool: Claude (Anthropic).
+I used Claude (Anthropic) as an assistant for this project.
 
-- It wrote the first version of `Artist.java`, `Song.java`, `Playlist.java`, `Main.java` and `LabTests.java`.
-- It wrote `.gitignore` and parts 1, 2 and 4 of this README.
-- It made the class diagram as a draw.io file and exported the picture.
-- It explained the ideas for part 3 and shortened my answers there, and helped me with Git.
+- Code: it wrote the first version of `Artist`, `Song`, `Playlist`, `Main` and `LabTests`.
+- Documentation: it made the class diagram and `.gitignore`, wrote README parts 1, 2 and 4, and edited my answers in part 3.
+- Learning: it helped me understand encapsulation, aggregation and how to use Git.
 
-I ran the program and the tests myself and changed `Main.java`.
+I ran the program and the tests myself, changed `Main.java` and fixed the bug described in part 3.
 AI code completion in the IDE was turned off.
