@@ -34,7 +34,7 @@ Playlist holds references to Song objects, but it does not own them. Songs are c
 
 **One bug I met and how I fixed it**
 
-I used Claude (Anthropic) as a reference/assistant for the initial boilerplate structure and drafting parts of the README. I reviewed the logic of Artist.java, Song.java, Playlist.java, Main.java, and LabTests.java, ran the tests myself, and verified the output. AI code completion in the IDE was turned off.
+I got the error "variable mine is already defined" because I declared it two times. Later I understood that one method cannot have two variables with the same name. I fixed it by deleting the second line and changing the first one.
 
 ## 4. AI use
 
