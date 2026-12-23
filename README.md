@@ -36,6 +36,9 @@ Playlist holds references to Song objects, but it does not own them. Songs are c
 
 I got the error "variable mine is already defined" because I declared it two times. Later I understood that one method cannot have two variables with the same name. I fixed it by deleting the second line and changing the first one.
 
+<img width="1522" height="715" alt="image" src="https://github.com/user-attachments/assets/51bcfbad-e6af-4ed6-9b96-0ab9e9620ead" />
+
+
 ## 4. AI use
 
 Tool: Claude (Anthropic).
