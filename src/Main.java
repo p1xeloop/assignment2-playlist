@@ -9,10 +9,9 @@ public class Main {
         System.out.println("Aru Nova active in 2020? " + aru.isActiveIn(2020));
 
         Song lights = new Song("City Lights", aru, 185);
-        Song rain = new Song("Summer Rain", aru, 214); // same artist object as City Lights
+        Song rain = new Song("Summer Rain", aru, 214); 
         Song road = new Song("Long Road", steppe, 247);
-        Song mine = new Song("TODO: YOUR NAME", steppe, 199); // TODO: put your own name here
-        System.out.println(lights);
+        Song mine = new Song("Ali", steppe, 199);        System.out.println(lights);
         System.out.println(rain);
         System.out.println(road);
         System.out.println(mine);
@@ -73,5 +72,7 @@ public class Main {
         copy[0] = null;
         System.out.println("Copy after the change: " + copy[0]);
         System.out.println("Playlist after the change: " + morning.get(0));
+
+
     }
 }
